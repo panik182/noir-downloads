@@ -15,17 +15,9 @@ Player de galerias de fotos e vídeos com saída independente para um segundo mo
 
 SHA-256: `0476976e6538ee09ddc0114a53fc3f85d9bcf19477df65890f6b6afb2b13c8cd`
 
-## Noir Visualizer 1.19.4
+## Noir Visualizer
 
-Gera vídeos de visualizador de música (MP4) para YouTube e redes: preset, mídia, ajustes, preview e exportação em até 4K, em 16:9, 9:16, 1:1 ou 4:5.
-
-**[Baixar Noir-Visualizer-1.19.4-portable.exe](https://github.com/panik182/noir-downloads/releases/download/visualizer-v1.19.4/Noir-Visualizer-1.19.4-portable.exe)** (92,4 MB)
-
-- **Requisitos:** Windows 10 ou 11, 64 bits, e **[FFmpeg](https://ffmpeg.org/download.html) instalado à parte** (não vem junto). O app procura no PATH ou você aponta o executável.
-- **Opcional:** [whisper.cpp](https://github.com/ggml-org/whisper.cpp) e um modelo `ggml-*.bin`, só para sincronizar letra pela voz.
-- **Como abrir:** baixe o `.exe` e dê duplo clique. É portátil, sem instalação.
-
-SHA-256: `17392e5c3db8c4d69f0dd987cbe00a53ada41809b3f5bec225e30cbb073a5141`
+Mudou de endereço: **[github.com/panik182/noir-visualizer](https://github.com/panik182/noir-visualizer)**. A partir da 1.20.0 o FFmpeg já vem dentro do app: é só baixar e abrir.
 
 ## Aviso do Windows SmartScreen
 
