@@ -2,18 +2,19 @@
 
 Aplicativos para Windows. Este repositório tem só os arquivos para baixar; não contém código-fonte.
 
-## NOIR Viewer 1.1.1
+## NOIR Viewer 1.2.0
 
 Player de galerias de fotos e vídeos com saída independente para um segundo monitor ou projetor. Interface em português, funciona offline e sem conta.
 
-**[Baixar NOIR-Viewer-1.1.1.exe](https://github.com/panik182/noir-downloads/releases/download/viewer-v1.1.1/NOIR-Viewer-1.1.1.exe)** (111,5 MB)
+**[Baixar NOIR-Viewer.exe](https://github.com/panik182/noir-downloads/releases/download/viewer-v1.2.0/NOIR-Viewer.exe)** (111,5 MB)
 
 - **Requisitos:** Windows 10 ou 11, 64 bits. Não precisa instalar .NET nem VLC.
 - **Como abrir:** baixe o `.exe` e dê duplo clique. É um arquivo único, sem instalação (na primeira abertura ele extrai os componentes para a pasta temporária do Windows).
+- **Atualização automática:** com internet, o app verifica se há versão nova ao abrir, baixa em segundo plano e troca ao fechar. Quem usa a 1.1.1 ou anterior precisa baixar a 1.2.0 manualmente uma vez.
 - **Uso básico:** arraste fotos, vídeos ou pastas para a janela e clique em **Play**. **Tela Extra** abre a saída independente (F11 alterna tela cheia, Esc volta). Organize o conteúdo em SETs e cenas; tudo é salvo automaticamente em `%APPDATA%\NOIR Viewer`.
 - **Formatos:** JPG, PNG, BMP, WebP estático; MP4, MOV, MKV, AVI, WebM, WMV (conforme o codec do arquivo).
 
-SHA-256: `0476976e6538ee09ddc0114a53fc3f85d9bcf19477df65890f6b6afb2b13c8cd`
+SHA-256: `5bc1845593d5e27bebf97f01e91764ef3f54a87b99e07a7ce93ab6a7a262cbb5`
 
 ## Noir Visualizer
 
